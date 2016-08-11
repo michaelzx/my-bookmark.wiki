@@ -1,3 +1,7 @@
+#ES6
+
+[传统 Ajax 已死，Fetch 永生](https://segmentfault.com/a/1190000003810652)
+
 #React
 
 ##react-redux
