@@ -1,3 +1,8 @@
+#ES7
+[async 更优雅异步体验](http://www.52cik.com/2016/07/12/async.html)
+
+[「大概可能也许是」目前最好的 JavaScript 异步方案 async/await](https://segmentfault.com/a/1190000004031880)
+
 #ES6
 
 [传统 Ajax 已死，Fetch 永生](https://segmentfault.com/a/1190000003810652)
@@ -5,7 +10,6 @@
 #React
 
 [Redux系列01：从一个简单例子了解action、store、reducer](https://yq.aliyun.com/articles/36261?spm=5176.8067842.tagmain.15.Pd5BXZ)
-
 
 [Redux系列02：一个炒鸡简单的react+redux例子](https://yq.aliyun.com/articles/36265?spm=5176.8067842.tagmain.11.Pd5BXZ)
 
