@@ -1,3 +1,3 @@
-[ES7](#ES7)
-[ES6](#ES6)
-[React](#React)
+[ES7](#es7)
+[ES6](#es6)
+[React](#react)
