@@ -10,6 +10,7 @@
 - [Immutable 详解及 React 中实践](http://www.w3ctech.com/topic/1595)
 
 ####Redux
+- [ducks-modular-redux](https://github.com/erikras/ducks-modular-redux)
 - [Redux中文文档](http://cn.redux.js.org/)
 - [Redux私人备忘录](https://github.com/michaelzx/my-bookmark/blob/master/redux-memo.md)
 - [Redux系列01：从一个简单例子了解action、store、reducer](https://yq.aliyun.com/articles/36261?spm=5176.8067842.tagmain.15.Pd5BXZ)
