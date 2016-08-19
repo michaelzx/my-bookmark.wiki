@@ -6,6 +6,7 @@
 - [传统 Ajax 已死，Fetch 永生](https://segmentfault.com/a/1190000003810652)  
 
 #React
+- [React 组件的生命周期](https://www.uis.cc/2016/03/29/React-component-life-cycle/)
 - [React/React Native 的ES5 ES6写法对照表](https://github.com/michaelzx/my-bookmark/blob/master/React-ES5-VS-ES6.md)
 - [Immutable 详解及 React 中实践](http://www.w3ctech.com/topic/1595)
 
